@@ -1,16 +1,49 @@
-# React + Vite
+# Saravanan Portfolio - Visual Enhancement V3
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This version fixes the hero layout and adds a lightweight Jupiter-style technology planet with an orbiting React mark.
 
-Currently, two official plugins are available:
+## Main fixes
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Portrait is cropped and positioned higher, so the full face stays visible.
+- The code card overlaps only the lower shoulder area, not the face.
+- Added a Jupiter-style planet with an orbiting and rotating React mark.
+- Added static Java, Spring Boot and PostgreSQL visual chips.
+- Fixed direct hash navigation such as `/#contact` and navbar active-state tracking.
+- Removed `content-visibility` because it could prevent reliable hash scrolling.
+- Kept only transform-based orbit animations plus one small background-band animation.
+- Mobile hides the planet and floating chips for clarity and performance.
+- Duplicate content remains removed across Hero, About, Skills and Learning.
 
-## React Compiler
+## Copy into your project
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Replace the matching files and folders in your existing Vite project.
 
-## Expanding the ESLint configuration
+Delete these old files if they are still present:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+src/App.css
+src/assets/
+```
+
+## Required dependencies
+
+Your existing project already has these. Otherwise run:
+
+```powershell
+npm install motion lucide-react
+```
+
+## Resume
+
+Place your final resume PDF here:
+
+```text
+public/Saravanan_ES_Resume.pdf
+```
+
+## Run and verify
+
+```powershell
+npm run dev
+npm run build
+```

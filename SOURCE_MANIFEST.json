@@ -1,0 +1,25 @@
+{
+  "project": "Saravanan Portfolio V3",
+  "entry": "src/main.jsx",
+  "profile_image": "public/images/profile-hero.webp",
+  "new_component": "src/components/TechPlanet.jsx",
+  "resume_expected": "public/Saravanan_ES_Resume.pdf",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "notes": [
+    "Jupiter-style tech planet",
+    "Orbiting React SVG",
+    "Hash navigation fix",
+    "Hero overlap fix"
+  ],
+  "version": "5.0-professional-hero-and-experience",
+  "visual_layout": "Separate full portrait and Developer.java panel",
+  "changes": [
+    "Removed the outer hero box and retained one profile image frame",
+    "Made the exact faint Java code clearly visible beside the portrait",
+    "Rebuilt experience with the finalized six quantified resume achievements",
+    "Fixed hash navigation and section heading positioning"
+  ]
+}
