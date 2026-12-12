@@ -1,49 +1,31 @@
-# Saravanan Portfolio - Visual Enhancement V3
+# Saravanan E S — Portfolio
 
-This version fixes the hero layout and adds a lightweight Jupiter-style technology planet with an orbiting React mark.
+A responsive React portfolio for Java full stack development, backend systems, and database engineering.
 
-## Main fixes
-
-- Portrait is cropped and positioned higher, so the full face stays visible.
-- The code card overlaps only the lower shoulder area, not the face.
-- Added a Jupiter-style planet with an orbiting and rotating React mark.
-- Added static Java, Spring Boot and PostgreSQL visual chips.
-- Fixed direct hash navigation such as `/#contact` and navbar active-state tracking.
-- Removed `content-visibility` because it could prevent reliable hash scrolling.
-- Kept only transform-based orbit animations plus one small background-band animation.
-- Mobile hides the planet and floating chips for clarity and performance.
-- Duplicate content remains removed across Hero, About, Skills and Learning.
-
-## Copy into your project
-
-Replace the matching files and folders in your existing Vite project.
-
-Delete these old files if they are still present:
-
-```text
-src/App.css
-src/assets/
-```
-
-## Required dependencies
-
-Your existing project already has these. Otherwise run:
+## Run locally
 
 ```powershell
-npm install motion lucide-react
-```
-
-## Resume
-
-Place your final resume PDF here:
-
-```text
-public/Saravanan_ES_Resume.pdf
-```
-
-## Run and verify
-
-```powershell
+npm ci
 npm run dev
-npm run build
 ```
+
+## Production build
+
+```powershell
+npm run build
+npm run preview
+```
+
+Deploy the generated `dist/` directory to a static host.
+
+## Main files
+
+- `src/Portfolio.jsx`: page content, navigation, project disclosure, and performance comparison.
+- `src/portfolio.css`: responsive styling, typography, keyboard focus, and reduced-motion behavior.
+- `public/Saravanan_ES_Resume.pdf`: current downloadable resume.
+- `public/images/profile-hero.webp`: portrait.
+- `public/favicon.svg`: matching se logo and red dot.
+
+The page presents one consolidated enterprise project with backend, database, workflow, migration, and production contributions. Performance values come from the supplied resume. Client identifiers and detailed KPI weights are intentionally omitted.
+
+Fonts use Google Fonts with local system-font fallbacks. The site has no backend or required environment variables.
